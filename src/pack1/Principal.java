@@ -17,18 +17,10 @@ public class Principal {
 	
 	Calendar hoje = Calendar.getInstance();
 	
-	int dia = hoje.get(Calendar.DAY_OF_MONTH);
-	int mes = hoje.get(Calendar.MONTH);
-	int ano = hoje.get(Calendar.YEAR);
-	
-	mes++; // o mês começa em 0 - janeiro		
-	
-
 	int hora = hoje.get(Calendar.HOUR_OF_DAY);
 	int minutos = hoje.get(Calendar.MINUTE);
 
 	System.out.printf("Hoje é " + df4.format(data1) + " e agora são %d horas e %d minutos", hora, minutos );
-	System.out.printf("\nHoje é dia %d/%d/%d, são %d horas e %d minutos", dia, mes, ano, hora, minutos );
 	
 	}
 }
